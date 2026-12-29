@@ -4,6 +4,11 @@
 
 **EnerPulse** is an Android application developed in Java that retrieves and displays energy market price data, including crude oil, natural gas, propane, and LNG-related indicators.
 
+
+<img width="1254" height="1254" alt="GasOil" src="https://github.com/user-attachments/assets/8f396505-bdce-44b7-8311-99dd23cddc77" />
+
+
+
 The application connects to the **Federal Reserve Economic Data (FRED) API** to retrieve economic observations in JSON format and display the latest available values.
 
 ### Features
@@ -40,6 +45,11 @@ With further development, it could become a useful energy-market monitoring plat
 
 **The broader goal is to explore how data travels across networks, from your router to remote servers, and how applications communicate with those servers to retrieve and process information.**
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a5ff43fe-9031-46bc-852e-413c78c2bcc2" width="45%" alt="Dark Mode"/>
+  <img src="https://github.com/user-attachments/assets/9bdbe333-43a0-4bd4-9a02-1dfa59ed1624" width="45%" alt="Light Mode"/>
+</p>
 
 
 ## Understanding Global Oil & Gas Markets
@@ -110,4 +120,4 @@ Oil and gas prices were chosen as a practical example because they provide an in
 
 ---
 
-**Made on 20/07/2026**
+**I Made it on 20/07/2026**
