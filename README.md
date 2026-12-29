@@ -1,5 +1,5 @@
 # Useful-Android-Apps
-# EnerPulse ⚡
+# EnerPulse
 ### Oil & Gas Market Prices — Android Application
 
 **EnerPulse** is an Android application developed in Java that retrieves and displays energy market price data, including crude oil, natural gas, propane, and LNG-related indicators.
